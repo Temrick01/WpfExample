@@ -1,0 +1,58 @@
+﻿<Window x:Class="WpfExample.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfExample"
+        mc:Ignorable="d"
+        Title="Лабораторная работа 2 - Вариант 0" Height="450" Width="600">
+
+    <StackPanel Margin="20">
+        <TextBlock Text="Выберите формулу для расчета:" FontSize="16" FontWeight="Bold" Margin="0,0,0,15"/>
+
+        <!-- Формула 1 -->
+        <RadioButton x:Name="rbFormula1" IsChecked="True" Margin="0,5">
+            <WrapPanel>
+                <TextBlock Text="Формула 1: S = a * b" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                <TextBlock Text="a = " VerticalAlignment="Center" Margin="20,0,5,0"/>
+                <TextBox x:Name="txtA1" Width="80" Margin="0,0,10,0"/>
+                <TextBlock Text="b = " VerticalAlignment="Center"/>
+                <TextBox x:Name="txtB1" Width="80"/>
+            </WrapPanel>
+        </RadioButton>
+
+        <!-- Формула 2 -->
+        <RadioButton x:Name="rbFormula2" Margin="0,5">
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,0">
+                <TextBlock Text="Формула 2: P = 2*(a+b)" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                <TextBlock Text="Сторона a: " VerticalAlignment="Center" Margin="20,0,5,0"/>
+                <TextBox x:Name="txtA2" Width="80" Margin="5,0"/>
+                <TextBlock Text="Сторона b: " VerticalAlignment="Center"/>
+                <TextBox x:Name="txtB2" Width="80" Margin="5,0"/>
+            </StackPanel>
+        </RadioButton>
+
+        <!-- Формула 3 -->
+        <RadioButton x:Name="rbFormula3" Margin="0,5">
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,0">
+                <TextBlock Text="Формула 3: V = a^3" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                <TextBlock Text="Ребро a: " VerticalAlignment="Center" Margin="20,0,5,0"/>
+                <TextBox x:Name="txtA3" Width="80"/>
+            </StackPanel>
+        </RadioButton>
+
+        <!-- Формула 4 -->
+        <RadioButton x:Name="rbFormula4" Margin="0,5">
+            <WrapPanel Margin="0,0,0,0">
+                <TextBlock Text="Формула 4: С = sqrt(a^2+b^2)" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                <TextBlock Text="Катет a: " VerticalAlignment="Center" Margin="20,0,5,0"/>
+                <TextBox x:Name="txtA4" Width="80" Margin="5,0"/>
+                <TextBlock Text="Катет b: " VerticalAlignment="Center"/>
+                <TextBox x:Name="txtB4" Width="80" Margin="5,0"/>
+            </WrapPanel>
+        </RadioButton>
+
+        <Button Content="Считать" Click="BtnCalculate_Click" 
+                HorizontalAlignment="Center" Width="150" Height="35" Margin="0,20,0,0" FontSize="14"/>
+    </StackPanel>
+</Window>
